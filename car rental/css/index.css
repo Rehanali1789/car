@@ -1,0 +1,709 @@
+/* =================================
+   RESET & GLOBAL SETTINGS
+================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Make ALL images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =================================
+   HEADER
+================================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 40px;
+  background-color: #0d1b2a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo img {
+  height: clamp(30px, 5vw, 45px);
+  width: auto;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #00d4ff;
+}
+
+/* Book Now Button */
+.booking-btn {
+  background-color: #00d4ff;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.booking-btn:hover {
+  background-color: #00aacc;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+.hero {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("../img/car-rental-index.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(22px, 4vw, 42px);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: clamp(15px, 2vw, 18px);
+  color: #ddd;
+}
+
+/* =================================
+   CAR IMAGES (FOR PRODUCTS PAGE)
+================================= */
+.car-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+footer {
+  background-color: #0d1b2a;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  header {
+    padding: 15px 25px;
+  }
+
+  nav a {
+    margin: 0 10px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+    margin: 15px 0;
+  }
+
+  nav a {
+    margin: 8px 0;
+    font-size: 16px;
+  }
+
+  .booking-btn {
+    margin-top: 10px;
+  }
+
+  .car-img {
+    max-height: 180px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .car-img {
+    max-height: 150px;
+  }
+
+  footer {
+    font-size: 13px;
+  }
+}
+
+
+
+
+
+
+/* =========================
+   ABOUT PAGE BACKGROUND
+========================= */
+
+/* Top background section */
+.about-hero {
+  min-height: 60vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("../img/car-rental-index.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-hero h1 {
+  font-size: clamp(26px, 4vw, 44px);
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  color: #ddd;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* Main about section */
+.about-main {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #f5f7fa, #ffffff);
+}
+
+/* Content box */
+.about-box {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.about-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #0d1b2a;
+}
+
+.about-text p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* About image */
+.about-image img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Active menu */
+nav a.active {
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-box {
+    grid-template-columns: 1fr;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .about-image {
+    order: -1;
+  }
+}
+
+
+
+
+
+
+/* =========================
+   SERVICES PAGE STYLES
+========================= */
+
+/* Hero background */
+.services-hero {
+  min-height: 55vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("../img/car-rental-services.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.services-hero h1 {
+  font-size: clamp(26px, 4vw, 44px);
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.services-hero p {
+  color: #ddd;
+  font-size: 18px;
+}
+
+/* Services cards section */
+.services-section {
+  padding: 80px 20px;
+  background: #f5f7fa;
+}
+
+.services-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Service card */
+.service-card {
+  background: #ffffff;
+  padding: 40px 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Icon */
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #0d1b2a;
+}
+
+.service-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Extra info */
+.service-info {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #0d1b2a, #1b263b);
+  color: #fff;
+}
+
+.service-info-box {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.service-info-box h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.service-info-box p {
+  font-size: 16px;
+  color: #ddd;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .services-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* PRODUCTS PAGE */
+
+.products-section {
+  padding: 100px 20px;
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(245,247,250,0.95),
+      rgba(245,247,250,0.95)
+    ),
+    url("../images/products-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.products-section h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.category-title {
+  max-width: 1100px;
+  margin: 40px auto 20px;
+  font-size: 26px;
+}
+
+/* GRID */
+.products-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.car-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.car-card.luxury {
+  border-top: 5px solid #00d4ff;
+}
+
+/* IMAGE */
+.car-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* PRICE */
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* SELECT */
+.price-select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* BUTTON */
+.book-btn {
+  display: block;
+  padding: 12px;
+  background: #00d4ff;
+  color: #000;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.book-btn:hover {
+  background: #00aacc;
+}
+
+
+/* PRODUCTS PAGE BACKGROUND */
+
+.products-section {
+  padding: 100px 20px;
+  min-height: 100vh;
+
+  /* Background Image */
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("../img/car-rental-index.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Headings */
+.products-section h1,
+.category-title {
+  color: #fff;
+}
+
+/* CARD */
+.car-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+
+
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-section {
+  padding: 100px 20px;
+  background: linear-gradient(to right, #0d1b2a, #1b263b);
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* LEFT INFO */
+.contact-info {
+  color: #fff;
+}
+
+.contact-info h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.info-box p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* RIGHT FORM */
+.contact-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #00d4ff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #00aacc;
+}
+
+/* =========================
+   CONTACT PAGE (WITH BG IMAGE)
+========================= */
+
+.contact-section {
+  padding: 100px 20px;
+  min-height: 100vh;
+
+  /* Background Image */
+  background: linear-gradient(
+      rgba(13, 27, 42, 0.85),
+      rgba(13, 27, 42, 0.85)
+    ),
+    url("../img/car-rental-index.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-form {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+}
+
+
+
+.booking-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../images/booking-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.booking-form {
+  background: #fff;
+  padding: 30px;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.booking-form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.booking-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.summary {
+  margin: 15px 0;
+  padding: 10px;
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+.booking-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #00d4ff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background: #00aacc;
+}
