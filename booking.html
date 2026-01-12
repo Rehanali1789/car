@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking | Car Rental</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <img src="img/profile-logo.avif" alt="Car Rental">
+    <span>Car Rental</span>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Cars</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Header Book Now ALWAYS goes to Cars page -->
+  <a class="booking-btn" href="products.html">Book Now</a>
+</header>
+
+
+<section class="booking-section">
+
+  <!-- ================= SELF DRIVE FORM ================= -->
+  <form id="selfForm" class="booking-form">
+
+    <h2>Self-Drive Booking</h2>
+
+    <input type="hidden" id="selfHours">
+    <input type="hidden" id="selfPrice">
+
+    <label>Name</label>
+    <input type="text" required>
+
+    <label>Phone Number</label>
+    <input type="tel" required>
+
+    <label>Pickup Date</label>
+    <input type="date" id="selfPickupDate" required>
+
+    <label>Pickup Time</label>
+    <input type="time" id="selfPickupTime" required>
+
+    <label>Return Date</label>
+    <input type="date" id="selfReturnDate" readonly>
+
+    <label>Return Time</label>
+    <input type="time" id="selfReturnTime" readonly>
+
+    <label>Driving License Number</label>
+    <input type="text" required>
+
+    <div class="summary">
+      <p><b>Selected Hours:</b> <span id="selfShowHours"></span></p>
+      <p><b>Total Price:</b> ₹ <span id="selfShowPrice"></span></p>
+    </div>
+
+    <label>Payment Method</label>
+    <select required>
+      <option>UPI</option>
+      <option>Card</option>
+      <option>Cash on Pickup</option>
+    </select>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+
+  <!-- ================= LUXURY FORM ================= -->
+  <form id="luxuryForm" class="booking-form">
+
+    <h2>Luxury Booking (With Driver)</h2>
+
+    <input type="hidden" id="luxHours">
+    <input type="hidden" id="luxPrice">
+
+    <label>Name</label>
+    <input type="text" required>
+
+    <label>Phone Number</label>
+    <input type="tel" required>
+
+    <label>Purpose</label>
+    <select required>
+      <option value="">Select</option>
+      <option>Event</option>
+      <option>Tourist</option>
+    </select>
+
+    <label>Pickup Date</label>
+    <input type="date" id="luxPickupDate" required>
+
+    <label>Pickup Time</label>
+    <input type="time" id="luxPickupTime" required>
+
+    <label>Return Date</label>
+    <input type="date" id="luxReturnDate" readonly>
+
+    <label>Return Time</label>
+    <input type="time" id="luxReturnTime" readonly>
+
+    <label>Driving License Number</label>
+    <input type="text" required>
+
+    <div class="summary">
+      <p><b>Selected Hours:</b> <span id="luxShowHours"></span></p>
+      <p><b>Total Price:</b> ₹ <span id="luxShowPrice"></span></p>
+    </div>
+
+    <label>Payment Method</label>
+    <select required>
+      <option>UPI</option>
+      <option>Card</option>
+      <option>Cash on Pickup</option>
+    </select>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+
+</section>
+
+<footer>
+  <p>📞 9876543210 | 📍 City Name</p>
+  <p>© 2026 Car Rental Service</p>
+</footer>
+
+<script src="js/booking.js"></script>
+</body>
+</html>
